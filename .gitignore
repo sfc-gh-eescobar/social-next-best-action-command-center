@@ -1,0 +1,20 @@
+# Node / React app
+social-nba-app/node_modules/
+social-nba-app/dist/
+node_modules/
+dist/
+
+# Env / secrets — never commit
+.env
+*.local
+social-nba-app/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

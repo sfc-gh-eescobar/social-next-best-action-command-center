@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 28" fill="none" role="img" aria-label="Aeris + Novo">
+  <!-- Placeholder brand mark: a "signal pulse" glyph. Swap this file for your own logo. -->
+  <circle cx="12" cy="14" r="3.6" fill="#A37C06"/>
+  <path d="M19 14a7 7 0 0 0-7-7" stroke="#A37C06" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 14a12 12 0 0 0-12-12" stroke="#75291A" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="34" y="19" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#1A1410">Aeris <tspan fill="#A37C06">+ Novo</tspan></text>
+</svg>
